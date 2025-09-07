@@ -1,0 +1,18 @@
+{
+    "name": "SkillGraphProject.Presentation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9efd21fb45ebb1649bdec4cbc70b0b45",
+        "GUID:e9c3fa0dbeb3d134fad661fe9f350120",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+    "name": "SkillGraphProject.Domain",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7ff1ab944e5beb44fb020a192272418b",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
