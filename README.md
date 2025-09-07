@@ -37,10 +37,6 @@
 - **SkillScreenPresenter**: связь UI и модели, логика интерфейса
 - **SkillScreenView**: логика отображения
 
-## Библиотеки
-
-- **VContainer** - Dependency Injection
-
 ## Особенности
 
 - Граф описывается в ScriptableObject (**SkillGraphSO**)
